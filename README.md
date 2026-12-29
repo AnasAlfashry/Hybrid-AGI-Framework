@@ -1,25 +1,31 @@
 # Hybrid Cognitive Frameworks for Safe and Contextual Artificial General Intelligence
 
-This repository contains the research paper submitted to AI Journey 2025, proposing a novel hybrid architecture for Artificial General Intelligence (AGI) that integrates:
+An independent research proposal by Anas Alfashry (July 2025), exploring a hybrid cognitive architecture for artificial general intelligence (AGI).
 
-- Neural and symbolic reasoning
-- Contextual learning dynamics
-- Embedded ethical decision-making protocols
+## Research focus
 
-## 📄 Paper Summary
+- Integration of neural and symbolic reasoning.
+- Contextual learning dynamics.
+- Embedded ethical decision-making protocols.
 
-**Title:** Hybrid Cognitive Frameworks for Safe and Contextual AGI  
-**Author:** Anas Alfashry  
-**Date:** July 2025  
-**Status:** Submitted to AI Journey 2025 Conference  
+The paper proposes a three-layered methodology for contextual, ethically grounded AGI. This repository is a research artifact, not a working AGI implementation or evidence that AGI has been achieved.
 
-The paper discusses the challenges in AGI development and introduces a three-layered methodology for safer, culturally aware, and ethically grounded AGI systems.
+## Research artifacts
 
-## 📁 Files
+| File | Description |
+| --- | --- |
+| [AGI_Paper_Am_LaTeX.pdf](AGI_Paper_Am_LaTeX.pdf) | Paper in PDF format |
+| [AGI_Paper_Am_LaTeX.tex](AGI_Paper_Am_LaTeX.tex) | LaTeX source |
+| [Research_papper.pdf](Research_papper.pdf) | Additional PDF artifact; version not established here |
 
-- `AGI_Paper_Am_LaTeX.pdf` — Final version of the paper
-- `AGI_Paper_Am_LaTeX.tex` — LaTeX source file
+## Publication status
 
-## 📜 License
+The paper was submitted to AI Journey 2025. This repository does not establish acceptance, peer review, publication, or independent experimental validation.
 
-This project is licensed under the MIT License — see the [LICENSE](./LICENSE) file for details.
+## Research review
+
+Feedback on assumptions, architectural clarity, limitations, evaluation design, and reproducibility is welcome through GitHub Issues. When reporting a concern, identify the relevant section and distinguish evidence from interpretation.
+
+## License
+
+A [LICENSE](LICENSE) file is present, but its text is incomplete. Refer to the repository owner for clarification before redistribution or reuse; this documentation change does not alter licensing terms.
